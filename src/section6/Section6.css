@@ -1,0 +1,64 @@
+.container {
+  width: 1200px;
+  margin-inline: auto;
+}
+
+.section_6 {
+  background-color: whitesmoke;
+}
+
+.section6 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.section6 h2 {
+  text-align: center;
+  margin-block: 70px;
+}
+
+.pricearea {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.pricecard {
+  margin-inline: 40px;
+}
+
+.pcardtop {
+  border-radius: 10px 10px 0 0;
+  text-align: center;
+  padding-inline: 100px;
+  padding-block: 20px;
+  background-color: sienna;
+  color: white;
+  line-height: 30px;
+}
+
+.pcardbottom {
+  background-color: white;
+  border-radius: 0 0 10px 10px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding-inline: 80px;
+  padding-block: 20px;
+}
+
+.pcardbottom p {
+  opacity: 0.5;
+  margin-bottom: 40px;
+}
+
+.pcardbottom a {
+  font-weight: 700;
+  text-decoration: none;
+  color: orangered;
+  padding-inline: 20px;
+  padding-block: 5px;
+  border: 2px solid orangered;
+}

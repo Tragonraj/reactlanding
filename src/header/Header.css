@@ -1,0 +1,36 @@
+.container {
+  width: 1200px;
+  margin-inline: auto;
+}
+
+header {
+  background-color: white;
+}
+
+.section1 {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.section1 h1 {
+  color: blueviolet;
+  padding-block: 10px;
+}
+
+.menu ul {
+  display: flex;
+  flex-direction: row;
+  margin: 20px;
+  list-style: none;
+}
+
+.menu ul li a {
+  padding: 20px;
+  color: black;
+  text-decoration: none;
+}
+
+.menu ul li a:hover {
+  color: orange;
+}

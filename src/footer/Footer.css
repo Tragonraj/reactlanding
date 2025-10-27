@@ -1,0 +1,13 @@
+.container {
+  width: 1200px;
+  margin-inline: auto;
+}
+
+footer {
+  margin-block: 20px;
+}
+
+.section9 {
+  text-align: center;
+  opacity: 0.5;
+}

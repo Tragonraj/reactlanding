@@ -1,0 +1,33 @@
+.container {
+  width: 1200px;
+  margin-inline: auto;
+}
+
+.section3 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-block: 40px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px;
+}
+
+.card i {
+  color: orange;
+  font-size: 32px;
+  padding-bottom: 10px;
+}
+
+.card h3 {
+  padding-bottom: 10px;
+}
+
+.card p {
+  text-align: center;
+  opacity: 0.5;
+}

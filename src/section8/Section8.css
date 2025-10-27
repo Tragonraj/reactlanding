@@ -1,0 +1,100 @@
+.container {
+  width: 1200px;
+  margin-inline: auto;
+}
+
+.section_8 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url(image/contact-bg.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding-block: 100px;
+}
+
+.section8 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.conleft {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  padding-right: 100px;
+  color: white;
+}
+
+.conleft h2 {
+  margin-bottom: 10px;
+}
+
+.conleft p {
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.conleft .icon {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.icon a i {
+  background-color: orangered;
+  padding: 20px;
+  border-radius: 50%;
+  color: white;
+  margin-right: 10px;
+}
+
+.conright {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+.nmail {
+  display: flex;
+  flex-direction: row;
+}
+
+.nmail input[placeholder="Name"] {
+  padding-block: 10px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+}
+
+.nmail input[placeholder="Email"] {
+  padding-block: 10px;
+  margin-bottom: 15px;
+}
+
+.sub {
+  display: flex;
+  flex-direction: column;
+}
+
+.sub input[placeholder="Subject"] {
+  padding-block: 15px;
+  margin-bottom: 15px;
+}
+
+.sub input[placeholder="Message"] {
+  padding-block: 25px;
+  margin-bottom: 15px;
+}
+
+.sub a {
+  text-decoration: none;
+  background-color: orangered;
+  padding-inline: 50px;
+  padding-block: 10px;
+  text-align: center;
+  color: white;
+  font-weight: 700;
+}
